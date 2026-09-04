@@ -50,20 +50,28 @@
 <header>
   <h1>Rig Log</h1>
   <p class="sub">Privacy Policy and Support</p>
-  <p class="date">Last updated 2 September 2026</p>
+  <p class="date">Last updated 3 September 2026</p>
 </header>
 
 <div class="lede">
-  <p style="margin:0"><strong>Rig Log does not collect your data.</strong> The app has no accounts, no sign-in, and no server. It does not transmit your duty logs, your location, or anything else off your device. Your records stay on your iPhone unless you choose to share them.</p>
+  <p style="margin:0"><strong>Your logs never leave your phone.</strong> Rig Log has no accounts, no sign-in and no server of its own. Your duty records, notes and photos are stored on your iPhone and are never transmitted. The app does collect anonymous usage statistics, described below, so we can see which parts of it work and which don't &mdash; that data contains nothing you typed and nothing that identifies you.</p>
 </div>
 
 <h2>What Rig Log stores, and where</h2>
 <p>Everything you enter — duty status changes, events, notes, photos you attach, inspection reports and your driver and carrier details — is written to a database on your iPhone. It is covered by your device's own encryption and by whatever passcode or biometric lock you use.</p>
 <p>None of it is uploaded. There is no Rig Log account and no Rig Log server to upload it to.</p>
 
-<h2>What Rig Log sends over the network</h2>
-<p>Nothing. The app makes no network requests of its own. It contains no analytics SDK, no advertising SDK, no crash-reporting service and no third-party tracking of any kind. It does not use the Advertising Identifier (IDFA) and does not track you across apps or websites.</p>
-<p>The only network activity associated with Rig Log is Apple's, described below.</p>
+<h2>Anonymous usage statistics</h2>
+<p>Rig Log uses Google Analytics for Firebase to count how the app is used, so we can tell which features earn their place and where people get stuck. What that means concretely:</p>
+<ul>
+  <li><strong>What is sent:</strong> which screens you open, which buttons you use to log an entry, whether a reminder was acted on, and whether a subscription screen led to a purchase. Each of these is a fixed event name from a short, published list &mdash; never free text.</li>
+  <li><strong>What is never sent:</strong> your duty logs, your notes, place names you typed, photos, your name, your carrier, your truck number, or anything else from your record. The log is the one thing this app exists to protect, and none of it is transmitted.</li>
+  <li><strong>No advertising identifier.</strong> The app is built against the version of the Analytics library that has the IDFA code removed entirely, so it cannot read your advertising identifier even in principle. The identifier-for-vendor is switched off too.</li>
+  <li><strong>No tracking, no ads.</strong> Ad personalisation, ad storage and ad user data are all disabled. Nothing is shared with data brokers or advertising networks, and Rig Log does not track you across other companies' apps or websites.</li>
+  <li><strong>No account to attach it to.</strong> Firebase assigns a random per-install identifier so repeat sessions from one phone can be counted once. It is not your Apple Account, not your device's serial number, and is not linked to your identity &mdash; because the app never learns your identity.</li>
+</ul>
+<p>Deleting the app removes that identifier. You can also stop the collection entirely by turning off <em>Allow Apps to Request to Track</em>-style analytics sharing in iOS Settings &rsaquo; Privacy &amp; Security &rsaquo; Analytics &amp; Improvements, or simply by not using the app.</p>
+<p>Google processes this data as our service provider; see the <a href="https://firebase.google.com/support/privacy">Firebase privacy documentation</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Subscriptions and payment</h2>
 <p>Rig Log Pro is sold as an auto-renewing subscription through Apple's In-App Purchase system. Purchases, renewals, refunds and cancellations are handled entirely by Apple.</p>
@@ -93,7 +101,7 @@
   <li><strong>Export it:</strong> use the export options on the Compliance tab.</li>
   <li><strong>Delete it:</strong> delete individual entries in the app, or delete the app to remove all of its data from your device.</li>
 </ul>
-<p>Because nothing leaves your phone, there is no copy held elsewhere for us to return or erase on request.</p>
+<p>Your <em>records</em> exist only on your phone, so deleting the app deletes them outright &mdash; there is no copy of your log held anywhere for us to return or erase. The anonymous usage statistics described above are not tied to you and cannot be traced back to an individual, so there is no personal analytics record to retrieve either.</p>
 
 <h2>A note about compliance</h2>
 <p>Rig Log is a manual logbook. It is <strong>not</strong> a registered Electronic Logging Device (ELD) and does not connect to a vehicle's engine control module. It is intended for drivers operating under an exemption from the ELD mandate. You remain responsible for the accuracy of your own records.</p>
